@@ -16,7 +16,7 @@ A postal airship flies letters between cliff-top lighthouses above a golden sea 
 
 1. **Wallpaper:** save `lock.png` and `home.png` to Photos, then add them under Settings > Wallpaper.
 2. **Icons:** in the Shortcuts app, make a shortcut with the action Open App. Choose Add to Home Screen and pick one of the icons as its picture.
-3. **Widgets:** the widgets are pictures to be inspired by, not something you can install. To get a real one, show Claude the picture and use the prompt in [`PROMPT.md`](https://github.com/lassehk96-ops/Claude-Widgets/blob/main/widgets/PROMPT.md).
+3. **Widgets:** the widgets are pictures to be inspired by, not something you can install. To get a real one, show Claude the picture and ask for a widget in that style.
 
 All numbers are invented samples.
 

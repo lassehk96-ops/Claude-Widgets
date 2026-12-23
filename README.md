@@ -33,7 +33,7 @@ Each package has a Lock Screen, a Home Screen, app icons and widget designs in o
 
 ![18 widget designs](widgets/overview.png)
 
-The widgets are pictures to be inspired by, not an app you can install. To get a real one, give Claude a picture you like and use the prompt in [`widgets/PROMPT.md`](widgets/PROMPT.md).
+The widgets are pictures to be inspired by, not an app you can install. To get a real one, show Claude a picture you like and ask for a widget in that style.
 
 All numbers are invented samples. Nobody's health data is in here.
 
