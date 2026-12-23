@@ -15,6 +15,15 @@ Pixel art for your iPhone: five wallpaper worlds, 18 health widget designs and a
 
 To download everything, press **Code** and then **Download ZIP**.
 
+## Packages: whole iPhone worlds
+
+Each package has a Lock Screen, a Home Screen, app icons and widget designs in one style.
+
+| World | Look inside | Download |
+|---|---|---|
+| The Sky Post | [Pictures](packages/the-sky-post) | [zip](https://github.com/lassehk96-ops/Claude-Widgets/raw/main/packages/the-sky-post.zip) |
+<!-- packages -->
+
 ## Use a wallpaper
 
 1. Save a `-lock.png` and a `-home.png` from the same world on your phone.
